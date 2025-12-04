@@ -49,7 +49,6 @@ export default function Users() {
             });
         });
 
-
         return () => {
             channel.unbind_all();
             pusher.unsubscribe("chat");
