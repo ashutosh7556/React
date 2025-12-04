@@ -1,0 +1,60 @@
+
+/* Container for the whole form */
+.login_form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 50px;
+    background: #f0f2f5; /* Light background */
+    font-family: Arial, sans-serif;
+}
+
+/* Inner box of the form */
+.login_container {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    width: 350px;
+    text-align: center;
+}
+
+/* Title */
+.login_title {
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: #333;
+}
+
+/* Inputs */
+.login_input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.login_input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Button */
+.login_button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login_button:hover {
+    background-color: #0056b3;
+}

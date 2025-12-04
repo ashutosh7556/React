@@ -1,0 +1,108 @@
+
+
+/* Title */
+.posts-container h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Form */
+.posts-container form {
+    background: #f9fafb;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 1px solid #e5e7eb;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.posts-container h3 {
+    margin-bottom: 15px;
+    color: #2d3748;
+}
+
+/* Labels & Inputs */
+.posts-container label {
+    font-weight: 500;
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+}
+.Title{
+    width: 99%;
+}
+
+.posts-container input,
+.posts-container textarea,
+.posts-container select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+    transition: all 0.2s ease;
+}
+
+.posts-container input:focus,
+.posts-container textarea:focus,
+.posts-container select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 3px rgba(0, 123, 255, 0.4);
+}
+
+.selecte_image{
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: red;
+    color: white;
+    border: none;
+    borderRadius: 50%;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    fontWeight: bold;
+    lineHeight: 18px;
+    textAlign: center;
+    padding: 0;
+}
+
+.posts-container button:hover {
+    background-color: #0056b3;
+}
+
+/* Posts List */
+.posts-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.posts-container li {
+    background: #f4f6f8;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #007bff;
+}
+
+.posts-container li strong {
+    color: #222;
+    font-size: 17px;
+}
+
+.posts-container li small {
+    color: #555;
+    font-size: 13px;
+}
+
+.posts-container .btn-primary {
+    background-color: #dc3545;
+    margin-top: 8px;
+}
+
+.posts-container .btn-primary:hover {
+    background-color: #a71d2a;
+}

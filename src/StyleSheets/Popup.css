@@ -1,0 +1,55 @@
+/* Overlay background */
+.popup-overlay {
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+/* Modal content */
+.popup-content {
+    background: #fff;
+    padding:20px 30px;
+    border-radius: 10px;
+    max-width: 400px;
+    width:90%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* Message */
+.popup-content p {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.popup-content .btn-yes {
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 6px;
+    border: none;
+    background-color: #6f8498;
+    color: #fff;
+    cursor: pointer;
+}
+
+.popup-content .btn-yes:hover {
+    background-color: #0056b3;
+}
+
+.popup-content .btn-no {
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 6px;
+    border: none;
+    background-color: #dc3545;
+    color: #fff;
+    cursor: pointer;
+}
+
+.popup-content .btn-no:hover {
+    background-color: #a71d2a;
+}

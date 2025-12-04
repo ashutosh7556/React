@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+main {
+    width: 80%; /* Or any desired width */
+    margin-left: auto;
+    margin-right: auto;
+    /* Shorthand: margin: 0 auto; */
+}
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+.card img {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.sidebar li{
+    background-color: #333;
+    padding: 15px;
+}
+.sidebar li a{
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+
+}
+.form{
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid #ddd;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    background-color: #fff;
+
+}
+
+
+/* Header height */
+header.header {
+    height: 60px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000; /* Keep header on top */
+}
+
+/* Sidebar */
+
+
+/* Content area */
+main {
+  /* space for sidebar */
+    padding: 80px 20px 20px; /* space under header */
+    width: calc(100% - 250px);
+    box-sizing: border-box;
+}

@@ -1,0 +1,57 @@
+.popup-overlay {
+    background: rgba(0, 0, 0, 0.7) !important;
+}
+
+.view-details-container {
+    text-align: center;
+}
+
+.slider-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin:25px 0;
+    width:100%;
+}
+
+.slider-img {
+    width: 110%;
+    max-width: 900px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.35);
+}
+
+
+.slide-btn {
+    background: #4e73df;
+    color: white;
+    font-size: 40px;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.slide-btn:hover {
+    background: #2e59d9;
+    transform: scale(1.1);
+}
+
+/* Close button */
+.btn-close {
+    margin-top: 25px;
+    background: #e74a3b;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-close:hover {
+    background: #c0392b;
+}
